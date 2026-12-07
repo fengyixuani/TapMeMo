@@ -90,6 +90,37 @@
 </section>
 
 <section class="sec">
+  <h2 style="text-align:center">Driving Meshes from Third-Party Generators</h2>
+  <p class="desc">The same animator applied to meshes produced by off-the-shelf image-to-3D generators (TRELLIS, Hunyuan3D, TripoSG) — our motion stage runs directly on arbitrary meshes, so it can animate third-party 3D assets as well. Textures are the generators' own condition-image projections.</p>
+  <div class="grid g3">
+    <figure class="card">
+      <video src="static/videos/ext_trellis_tpose_01_run.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">"a person runs forward quickly"</p><p class="note">TRELLIS #01 — run</p></figcaption>
+    </figure>
+    <figure class="card">
+      <video src="static/videos/ext_trellis_tpose_01_dance.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">"a person is dancing"</p><p class="note">TRELLIS #01 — dance</p></figcaption>
+    </figure>
+    <figure class="card">
+      <video src="static/videos/ext_hy_tpose_02_dance.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">"a person is dancing"</p><p class="note">Hunyuan3D #02 — dance</p></figcaption>
+    </figure>
+    <figure class="card">
+      <video src="static/videos/ext_hy21_tpose_02_kick.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">"a person kicks with the right leg"</p><p class="note">Hunyuan3D-2.1 #02 — kick</p></figcaption>
+    </figure>
+    <figure class="card">
+      <video src="static/videos/ext_triposg_tpose_06_wave.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">"a person waves the right hand"</p><p class="note">TripoSG #06 — wave</p></figcaption>
+    </figure>
+    <figure class="card">
+      <video src="static/videos/ext_hy_tpose_02_run.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">"a person runs forward quickly"</p><p class="note">Hunyuan3D #02 — run</p></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec">
   <h2 style="text-align:center">Text/Image-to-3D Generation</h2>
   <p class="desc">Stage 1 of our pipeline: from a text prompt (or an image prompt for off-the-shelf generators), we optimize 3D Gaussians with SDS, then extract a clean textured mesh (visibility-carved). 360&deg; turntable, same camera for both panels.</p>
   <div class="grid g3">
