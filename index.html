@@ -98,16 +98,16 @@
       <figcaption class="meta"><p class="prompt">"a person kicks with the right leg"</p><p class="note">Hunyuan3D-2.1 #02 zombie &mdash; kick</p></figcaption>
     </figure>
     <figure class="card">
-      <video src="static/videos/ext_hy21_tpose_04_dance.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
-      <figcaption class="meta"><p class="prompt">"a person is dancing"</p><p class="note">Hunyuan3D-2.1 #04 wizard &mdash; dance</p></figcaption>
+      <video src="static/videos/ext_hy21_tpose_08_run.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">"a person runs forward quickly"</p><p class="note">Hunyuan3D-2.1 #08 chef &mdash; run</p></figcaption>
     </figure>
     <figure class="card">
-      <video src="static/videos/ext_triposg_tpose_06_wave.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
-      <figcaption class="meta"><p class="prompt">"a person waves the right hand"</p><p class="note">TripoSG #06 alien &mdash; wave</p></figcaption>
+      <video src="static/videos/ext_triposg_tpose_12_box.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">"a person punches with both hands like a boxer"</p><p class="note">TripoSG #12 firefighter &mdash; box</p></figcaption>
     </figure>
     <figure class="card">
-      <video src="static/videos/ext_triposg_tpose_11_box.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
-      <figcaption class="meta"><p class="prompt">"a person punches with both hands like a boxer"</p><p class="note">TripoSG #11 skeleton &mdash; box</p></figcaption>
+      <video src="static/videos/ext_triposg_tpose_13_kick.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">"a person kicks with the right leg"</p><p class="note">TripoSG #13 ninja &mdash; kick</p></figcaption>
     </figure>
   </div>
 </section>
@@ -117,16 +117,16 @@
   <p class="desc">Stage 1 of our pipeline: from a text prompt (or an image prompt for off-the-shelf generators), we optimize 3D Gaussians with SDS, then extract a clean textured mesh (visibility-carved). 360&deg; turntable, same camera for both panels.</p>
   <div class="grid g3">
     <figure class="card">
-      <video src="static/videos/x23d_ours_07.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
-      <figcaption class="meta"><p class="prompt">"a superhero in a red suit"</p><p class="note">ours — MVDream-SDS prior, rest-pose init</p></figcaption>
+      <video src="static/videos/x23d_ours_00.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">"a medieval knight in silver armor"</p><p class="note">ours — MVDream-SDS prior, rest-pose init</p></figcaption>
     </figure>
     <figure class="card">
       <video src="static/videos/x23d_ours_09.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
       <figcaption class="meta"><p class="prompt">"a samurai warrior"</p><p class="note">ours</p></figcaption>
     </figure>
     <figure class="card">
-      <video src="static/videos/x23d_ours_12.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
-      <figcaption class="meta"><p class="prompt">"a firefighter in uniform"</p><p class="note">ours</p></figcaption>
+      <video src="static/videos/x23d_ours_15.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">"a female elf archer"</p><p class="note">ours</p></figcaption>
     </figure>
     <p style="text-align:center;margin-top:14px"><img src="static/img/image2d_grid.png" alt="image prompts" style="max-width:640px;border:1px solid #e5e7eb;border-radius:8px"></p>
     <p class="caption">Image prompts used by the off-the-shelf generators (Hunyuan3D / TripoSG / TRELLIS) for the same characters — image-to-3D baselines in Table&nbsp;VII; turntables above are from our text-to-3D generator.</p>
@@ -142,27 +142,12 @@
       <figcaption class="meta"><p class="prompt">3D: "a cat person in a hoodie" (TRELLIS) &nbsp;|&nbsp; Motion: "a person is dancing"</p><p class="note">TRELLIS #05 &mdash; dance</p></figcaption>
     </figure>
     <figure class="card">
-      <video src="static/videos/ext_hy21_tpose_08_run.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
-      <figcaption class="meta"><p class="prompt">3D: "a chef in a white uniform" (Hunyuan3D-2.1) &nbsp;|&nbsp; Motion: "a person runs forward quickly"</p><p class="note">Hunyuan3D-2.1 #08 &mdash; run</p></figcaption>
+      <video src="static/videos/ext_triposg_tpose_04_wave.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">3D: "an old wizard with a long robe and beard" (TripoSG) &nbsp;|&nbsp; Motion: "a person waves the right hand"</p><p class="note">TripoSG #04 &mdash; wave</p></figcaption>
     </figure>
     <figure class="card">
-      <video src="static/videos/ext_triposg_tpose_13_kick.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
-      <figcaption class="meta"><p class="prompt">3D: "a ninja in black clothes" (TripoSG) &nbsp;|&nbsp; Motion: "a person kicks with the right leg"</p><p class="note">TripoSG #13 &mdash; kick</p></figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="sec">
-  <h2 style="text-align:center">Comparison with Prior Animators</h2>
-  <p class="desc">One mesh, four animators on the original (non-remeshed) meshes: our B* (predicted field / sensed field), AnyTop+LBS and UniMate+LBS on a template skeleton. AnimateAnyMesh runs only at the training mesh resolution, so it is compared on the same meshes in the paper (Table&nbsp;IV). Frames at 0.6/1.2/1.8/2.4 s of the 15 scored frames.</p>
-  <div class="grid g2">
-    <figure class="card">
-      <video src="static/videos/cmp_animators_00.mp4" controls loop muted playsinline preload="metadata"></video>
-      <figcaption class="meta"><p class="prompt">"walks forward" on our generated knight</p><p class="note">#00 — B* / B*+S / AnyTop / UniMate</p></figcaption>
-    </figure>
-    <figure class="card">
-      <video src="static/videos/cmp_animators_10.mp4" controls loop muted playsinline preload="metadata"></video>
-      <figcaption class="meta"><p class="prompt">"walks forward" on our generated goblin</p><p class="note">#10 — B* / B*+S / AnyTop / UniMate</p></figcaption>
+      <video src="static/videos/ext_trellis_tpose_07_box.mp4" controls loop muted autoplay playsinline preload="metadata"></video>
+      <figcaption class="meta"><p class="prompt">3D: "a superhero in a red suit" (TRELLIS) &nbsp;|&nbsp; Motion: "a person punches with both hands like a boxer"</p><p class="note">TRELLIS #07 &mdash; box</p></figcaption>
     </figure>
   </div>
 </section>
